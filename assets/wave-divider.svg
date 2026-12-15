@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 40" width="1000" height="40" role="img" aria-label="wave divider">
+  <style>
+    .w1 { animation: drift 8s linear infinite; }
+    .w2 { animation: drift 12s linear infinite reverse; }
+    @keyframes drift { from { transform: translateX(0) } to { transform: translateX(-200px) } }
+    .b { animation: up 4s ease-in infinite; opacity: 0; }
+    @keyframes up { 0% { transform: translateY(0); opacity: 0 } 20% { opacity: .9 } 100% { transform: translateY(-26px); opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .b { opacity: .6; } }
+  </style>
+  <path class="w2" d="M0 24 Q 50 14 100 24 T 200 24 T 300 24 T 400 24 T 500 24 T 600 24 T 700 24 T 800 24 T 900 24 T 1000 24 T 1100 24 T 1200 24" fill="none" stroke="#8be3f5" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+  <path class="w1" d="M0 30 Q 50 20 100 30 T 200 30 T 300 30 T 400 30 T 500 30 T 600 30 T 700 30 T 800 30 T 900 30 T 1000 30 T 1100 30 T 1200 30" fill="none" stroke="#2a9fd0" stroke-width="3" stroke-linecap="round"/>
+  <g fill="none" stroke="#2a9fd0" stroke-width="1.5">
+    <circle class="b" cx="220" cy="30" r="3"/>
+    <circle class="b" cx="500" cy="30" r="2.5" style="animation-delay:-1.4s"/>
+    <circle class="b" cx="780" cy="30" r="3.5" style="animation-delay:-2.7s"/>
+  </g>
+</svg>

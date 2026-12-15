@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 150" width="1000" height="150" role="img" aria-label="Seabed with a crab: thanks for swimming by">
+  <defs>
+    <linearGradient id="deep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#083a63" stop-opacity="0"/>
+      <stop offset="0.45" stop-color="#083a63"/>
+      <stop offset="1" stop-color="#062a4f"/>
+    </linearGradient>
+    <linearGradient id="sand2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3d9a4"/>
+      <stop offset="1" stop-color="#c9a56a"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .msg { font-size: 20px; font-weight: 700; fill: #dff7ff; }
+    .crab { animation: scuttle 14s ease-in-out infinite; }
+    @keyframes scuttle { 0%,100% { transform: translateX(120px) } 50% { transform: translateX(760px) } }
+    .claw { transform-box: fill-box; transform-origin: 50% 100%; animation: snip 1.2s ease-in-out infinite; }
+    @keyframes snip { 0%,100% { transform: rotate(-10deg) } 50% { transform: rotate(12deg) } }
+    .weed { transform-box: fill-box; transform-origin: 50% 100%; animation: sway 4.5s ease-in-out infinite; }
+    @keyframes sway { 0%,100% { transform: rotate(-6deg) } 50% { transform: rotate(6deg) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect width="1000" height="150" fill="url(#deep)"/>
+  <text class="msg" x="500" y="62" text-anchor="middle">thanks for swimming by ~ &gt;&lt;((°&gt;</text>
+  <path class="weed" d="M60 140 C 50 110, 75 95, 62 70 L 70 70 C 82 98, 62 112, 72 140 Z" fill="#2f9e6e"/>
+  <path class="weed" style="animation-delay:-2s" d="M940 140 C 930 108, 955 92, 942 64 L 950 64 C 962 95, 942 112, 952 140 Z" fill="#3cc184"/>
+  <path d="M0 118 Q 120 104 250 116 T 500 114 T 750 112 T 1000 116 V 150 H 0 Z" fill="url(#sand2)"/>
+  <g fill="#fff6e0" opacity="0.9">
+    <path d="M300 128 a 9 9 0 0 1 18 0 z"/><path d="M640 126 a 7 7 0 0 1 14 0 z"/>
+  </g>
+  <path d="M870 128 l 6 -10 l 6 10 l 10 2 l -8 6 l 2 10 l -10 -5 l -10 5 l 2 -10 l -8 -6 z" fill="#ff9e6b" transform="translate(0 -10)"/>
+  <g class="crab">
+    <g transform="translate(0 104)">
+      <g stroke="#d9432f" stroke-width="3" stroke-linecap="round">
+        <line x1="-14" y1="8" x2="-24" y2="16"/><line x1="-10" y1="10" x2="-18" y2="20"/>
+        <line x1="14" y1="8" x2="24" y2="16"/><line x1="10" y1="10" x2="18" y2="20"/>
+      </g>
+      <ellipse cx="0" cy="6" rx="18" ry="11" fill="#f05a40"/>
+      <path class="claw" d="M-20 -2 q -10 -10 -2 -16 q 2 6 8 4 q -2 6 -6 12 z" fill="#f05a40"/>
+      <path class="claw" style="animation-delay:-.6s" d="M20 -2 q 10 -10 2 -16 q -2 6 -8 4 q 2 6 6 12 z" fill="#f05a40"/>
+      <line x1="-5" y1="-4" x2="-6" y2="-10" stroke="#f05a40" stroke-width="2"/>
+      <line x1="5" y1="-4" x2="6" y2="-10" stroke="#f05a40" stroke-width="2"/>
+      <circle cx="-6" cy="-11" r="2.6" fill="#1a1a1a"/><circle cx="6" cy="-11" r="2.6" fill="#1a1a1a"/>
+    </g>
+  </g>
+</svg>

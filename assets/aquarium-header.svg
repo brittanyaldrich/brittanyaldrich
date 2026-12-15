@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -30 1000 370" width="1000" height="370" role="img" aria-label="Animated aquarium: hi, I'm brittany. Data analyst and web developer in San Diego.">
+  <defs>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8be3f5"/>
+      <stop offset="0.35" stop-color="#2a9fd0"/>
+      <stop offset="0.75" stop-color="#0d5a8f"/>
+      <stop offset="1" stop-color="#083a63"/>
+    </linearGradient>
+    <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3d9a4"/>
+      <stop offset="1" stop-color="#c9a56a"/>
+    </linearGradient>
+    <linearGradient id="ray" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.25"/>
+      <stop offset="0.08" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.92" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.18"/>
+    </linearGradient>
+    <clipPath id="tank"><rect x="20" y="40" width="960" height="280" rx="18"/></clipPath>
+
+    <!-- reusable fish -->
+    <g id="fishA">
+      <path d="M0 0 C 14 -16, 44 -16, 58 0 C 44 16, 14 16, 0 0 Z"/>
+      <path d="M2 0 L -16 -12 L -12 0 L -16 12 Z"/>
+      <circle cx="44" cy="-3" r="3.2" fill="#fff"/>
+      <circle cx="45" cy="-3" r="1.6" fill="#0b1b2b"/>
+    </g>
+    <g id="fishB">
+      <path d="M0 0 C 8 -22, 30 -24, 40 0 C 30 24, 8 22, 0 0 Z"/>
+      <path d="M2 0 L -12 -10 L -9 0 L -12 10 Z"/>
+      <path d="M14 -17 L 22 -26 L 26 -16 Z" opacity="0.8"/>
+      <circle cx="30" cy="-4" r="2.6" fill="#fff"/>
+      <circle cx="31" cy="-4" r="1.3" fill="#0b1b2b"/>
+    </g>
+  </defs>
+
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .title { font-size: 46px; font-weight: 800; fill: #ffffff; letter-spacing: -0.5px; }
+    .sub { font-size: 19px; font-weight: 600; fill: #dff7ff; letter-spacing: 0.4px; }
+    .tag { font-size: 14px; font-weight: 600; fill: #083a63; }
+
+    .ray { animation: shimmer 7s ease-in-out infinite; }
+    .ray.r2 { animation-delay: -2.5s; } .ray.r3 { animation-delay: -4.8s; }
+    @keyframes shimmer { 0%,100% { opacity: .35 } 50% { opacity: .9 } }
+
+    .weed { transform-box: fill-box; transform-origin: 50% 100%; animation: sway 4.5s ease-in-out infinite; }
+    .weed.w2 { animation-duration: 5.5s; animation-delay: -1.2s; }
+    .weed.w3 { animation-duration: 3.8s; animation-delay: -2.4s; }
+    @keyframes sway { 0%,100% { transform: rotate(-5deg) } 50% { transform: rotate(5deg) } }
+
+    .swimR { animation: swimR linear infinite; }
+    .swimL { animation: swimL linear infinite; }
+    @keyframes swimR { from { transform: translateX(-120px) } to { transform: translateX(1120px) } }
+    @keyframes swimL { from { transform: translateX(1120px) } to { transform: translateX(-120px) } }
+    .bob { animation: bob 2.4s ease-in-out infinite; }
+    @keyframes bob { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-6px) } }
+
+    .bub { animation: rise linear infinite; opacity: 0; }
+    @keyframes rise {
+      0% { transform: translateY(0); opacity: 0 }
+      10% { opacity: .85 }
+      90% { opacity: .6 }
+      100% { transform: translateY(-250px); opacity: 0 }
+    }
+
+    .blink { transform-box: fill-box; transform-origin: center; animation: blink 5s infinite; }
+    @keyframes blink { 0%,92%,100% { transform: scaleY(1) } 95% { transform: scaleY(0.1) } }
+    .tail { transform-box: fill-box; transform-origin: 0% 100%; animation: flick 3s ease-in-out infinite; }
+    @keyframes flick { 0%,100% { transform: rotate(-8deg) } 50% { transform: rotate(10deg) } }
+
+    .surface { animation: lap 6s ease-in-out infinite; }
+    @keyframes lap { 0%,100% { transform: translateX(0) } 50% { transform: translateX(-40px) } }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+      .bub { opacity: .6; }
+    }
+  </style>
+
+  <!-- cat (chud) peeking over the tank -->
+  <g transform="translate(800 -16)">
+    <path class="tail" d="M118 40 C 150 30, 150 0, 132 -2" fill="none" stroke="#3b3b46" stroke-width="10" stroke-linecap="round"/>
+    <path d="M0 48 L 6 6 L 30 26 Z" fill="#3b3b46"/>
+    <path d="M110 48 L 104 6 L 80 26 Z" fill="#3b3b46"/>
+    <path d="M10 40 L 12 16 L 26 28 Z" fill="#f4a6b8"/>
+    <path d="M100 40 L 98 16 L 84 28 Z" fill="#f4a6b8"/>
+    <ellipse cx="55" cy="52" rx="58" ry="40" fill="#3b3b46"/>
+    <g class="blink">
+      <ellipse cx="34" cy="44" rx="9" ry="11" fill="#c8f56a"/>
+      <ellipse cx="76" cy="44" rx="9" ry="11" fill="#c8f56a"/>
+      <ellipse cx="35" cy="45" rx="3.5" ry="8" fill="#14141a"/>
+      <ellipse cx="77" cy="45" rx="3.5" ry="8" fill="#14141a"/>
+    </g>
+    <path d="M50 58 L 60 58 L 55 64 Z" fill="#f4a6b8"/>
+    <g stroke="#cfd3dc" stroke-width="1.5" stroke-linecap="round">
+      <line x1="20" y1="60" x2="-6" y2="56"/><line x1="20" y1="64" x2="-6" y2="66"/>
+      <line x1="90" y1="60" x2="116" y2="56"/><line x1="90" y1="64" x2="116" y2="66"/>
+    </g>
+  </g>
+
+  <g clip-path="url(#tank)">
+    <rect x="20" y="40" width="960" height="280" fill="url(#water)"/>
+
+    <!-- surface ripple -->
+    <path class="surface" d="M0 52 Q 40 44 80 52 T 160 52 T 240 52 T 320 52 T 400 52 T 480 52 T 560 52 T 640 52 T 720 52 T 800 52 T 880 52 T 960 52 T 1040 52 T 1120 52 V 40 H 0 Z" fill="#c9f3ff" opacity="0.7"/>
+
+    <!-- light rays -->
+    <polygon class="ray" points="120,40 190,40 330,320 190,320" fill="url(#ray)"/>
+    <polygon class="ray r2" points="420,40 470,40 600,320 500,320" fill="url(#ray)"/>
+    <polygon class="ray r3" points="690,40 760,40 900,320 760,320" fill="url(#ray)"/>
+
+    <!-- title -->
+    <text class="title" x="70" y="128">hi, i'm brittany</text>
+    <text class="sub" x="72" y="162">data analyst  ·  web developer  ·  san diego, ca</text>
+    <g transform="translate(72 180)">
+      <rect width="138" height="28" rx="14" fill="#c9f3ff"/>
+      <text class="tag" x="69" y="19" text-anchor="middle">SQL · Tableau</text>
+      <rect x="148" width="168" height="28" rx="14" fill="#ffd6a5"/>
+      <text class="tag" x="232" y="19" text-anchor="middle">JavaScript · PWAs</text>
+      <rect x="326" width="146" height="28" rx="14" fill="#cdb4ff"/>
+      <text class="tag" x="399" y="19" text-anchor="middle">B.S. Biology</text>
+    </g>
+
+    <!-- fish -->
+    <g class="swimR" style="animation-duration:18s"><g transform="translate(0 236)"><g class="bob"><use href="#fishA" fill="#ff8c42"/></g></g></g>
+    <g class="swimR" style="animation-duration:26s;animation-delay:-9s"><g transform="translate(0 112)"><g class="bob" style="animation-delay:-1s"><use href="#fishB" fill="#ffd23f"/></g></g></g>
+    <g class="swimL" style="animation-duration:22s;animation-delay:-4s"><g transform="translate(0 272) scale(-1 1)"><g class="bob" style="animation-delay:-.6s"><use href="#fishA" fill="#ff6b9a"/></g></g></g>
+    <g class="swimL" style="animation-duration:31s;animation-delay:-17s"><g transform="translate(0 214) scale(-0.7 0.7)"><g class="bob"><use href="#fishB" fill="#6ee7d0"/></g></g></g>
+    <g class="swimR" style="animation-duration:14s;animation-delay:-6s"><g transform="translate(0 296) scale(0.5)"><g class="bob"><use href="#fishA" fill="#b9a7ff"/></g></g></g>
+
+    <!-- seabed -->
+    <path d="M20 292 Q 140 276 260 290 T 520 288 T 780 286 T 1000 290 V 340 H 0 Z" fill="url(#sand)"/>
+    <g fill="#a8885a" opacity="0.6">
+      <ellipse cx="180" cy="304" rx="9" ry="5"/><ellipse cx="200" cy="309" rx="6" ry="4"/>
+      <ellipse cx="610" cy="302" rx="10" ry="5"/><ellipse cx="880" cy="306" rx="7" ry="4"/>
+    </g>
+
+    <!-- seaweed + coral -->
+    <path class="weed" d="M60 300 C 50 260, 75 240, 62 200 C 55 175, 70 160, 66 140 L 74 140 C 80 165, 66 180, 74 205 C 86 245, 62 262, 72 300 Z" fill="#2f9e6e"/>
+    <path class="weed w2" d="M90 300 C 84 270, 104 255, 94 222 C 90 205, 98 195, 96 180 L 103 180 C 107 200, 98 210, 103 228 C 112 258, 96 272, 100 300 Z" fill="#3cc184"/>
+    <path class="weed w3" d="M930 300 C 920 255, 945 235, 932 190 C 925 160, 940 150, 936 125 L 944 125 C 950 152, 936 165, 944 195 C 956 238, 932 258, 942 300 Z" fill="#2f9e6e"/>
+    <path class="weed" d="M520 300 C 514 280, 530 268, 524 246 L 531 246 C 537 270, 523 282, 528 300 Z" fill="#3cc184"/>
+    <g fill="#ff7b9c">
+      <path d="M850 300 L 852 262 L 842 240 M852 262 L 866 238 M852 276 L 872 258" stroke="#ff7b9c" stroke-width="7" stroke-linecap="round" fill="none"/>
+    </g>
+    <g fill="#ffb067">
+      <path d="M330 300 L 330 270 L 318 254 M330 270 L 344 250" stroke="#ffb067" stroke-width="6" stroke-linecap="round" fill="none"/>
+    </g>
+
+    <!-- treasure chest -->
+    <g transform="translate(700 262)">
+      <rect x="0" y="14" width="56" height="26" rx="3" fill="#8b5a2b"/>
+      <path d="M0 16 Q 28 -6 56 16 Z" fill="#a0692f"/>
+      <rect x="0" y="14" width="56" height="4" fill="#e9b949"/>
+      <rect x="24" y="16" width="8" height="12" rx="2" fill="#e9b949"/>
+    </g>
+
+    <!-- bubbles -->
+    <g fill="none" stroke="#ffffff" stroke-width="1.6">
+      <circle class="bub" cx="726" cy="270" r="4" style="animation-duration:5s"/>
+      <circle class="bub" cx="732" cy="270" r="2.5" style="animation-duration:4s;animation-delay:-1.5s"/>
+      <circle class="bub" cx="722" cy="270" r="3" style="animation-duration:6s;animation-delay:-3s"/>
+      <circle class="bub" cx="80" cy="290" r="3.5" style="animation-duration:7s;animation-delay:-2s"/>
+      <circle class="bub" cx="940" cy="290" r="3" style="animation-duration:6.5s;animation-delay:-4s"/>
+      <circle class="bub" cx="526" cy="290" r="2.5" style="animation-duration:5.5s;animation-delay:-.5s"/>
+      <circle class="bub" cx="300" cy="300" r="3.5" style="animation-duration:8s;animation-delay:-5s"/>
+    </g>
+
+    <rect x="20" y="40" width="960" height="280" fill="url(#glass)"/>
+  </g>
+
+  <!-- tank frame -->
+  <rect x="20" y="40" width="960" height="280" rx="18" fill="none" stroke="#0b2a45" stroke-width="6"/>
+  <rect x="14" y="34" width="972" height="12" rx="6" fill="#0b2a45"/>
+  <!-- chud's paws on the rim -->
+  <g fill="#3b3b46">
+    <ellipse cx="822" cy="40" rx="15" ry="9"/><ellipse cx="888" cy="40" rx="15" ry="9"/>
+  </g>
+  <g stroke="#26262e" stroke-width="1.5" stroke-linecap="round">
+    <line x1="817" y1="44" x2="817" y2="48"/><line x1="823" y1="44" x2="823" y2="48"/><line x1="829" y1="44" x2="829" y2="48"/>
+    <line x1="883" y1="44" x2="883" y2="48"/><line x1="889" y1="44" x2="889" y2="48"/><line x1="895" y1="44" x2="895" y2="48"/>
+  </g>
+</svg>
