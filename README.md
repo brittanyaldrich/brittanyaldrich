@@ -81,6 +81,7 @@ An end-to-end analysis of San Diego animal services outcomes from **FY 2021–22
   <tr>
     <td width="50%" valign="top">
       <h3>🖱️ <a href="https://github.com/brittanyaldrich/chudcllicker">ChudClicker</a></h3>
+      <a href="https://chud.studio/clicker/"><img src="https://img.shields.io/badge/%E2%96%B6_play-ff8c42?style=flat-square" alt="Play ChudClicker"/></a><br/><br/>
       An incremental clicker game with upgrades, achievements, a skin catalog, a stats page, and save/load.<br/><br/>
       <b>Highlights:</b> modular vanilla JS (state, save, audio, and particle systems), installable offline PWA with a service worker, deployed on Netlify<br/><br/>
       <img src="https://img.shields.io/badge/JavaScript-1F6FB2?style=flat-square" alt="JavaScript"/> <img src="https://img.shields.io/badge/PWA-1F6FB2?style=flat-square" alt="PWA"/> <img src="https://img.shields.io/badge/Netlify-5B3E96?style=flat-square" alt="Netlify"/>
@@ -101,12 +102,28 @@ An end-to-end analysis of San Diego animal services outcomes from **FY 2021–22
     </td>
     <td width="50%" valign="top">
       <h3>🐦 <a href="https://github.com/brittanyaldrich/flappychud">Flappy Chud</a></h3>
-      A side-scrolling arcade game starring Chud, playable in the browser.<br/><br/>
+      <a href="https://chud.studio/flappy/"><img src="https://img.shields.io/badge/%E2%96%B6_play-ff8c42?style=flat-square" alt="Play Flappy Chud"/></a><br/><br/>
+      A side-scrolling arcade game starring Chud: dodge the cigs, eat the lizards.<br/><br/>
       <b>Highlights:</b> built with Expo (React Native) and exported to the web, so one codebase can target web and mobile<br/><br/>
       <img src="https://img.shields.io/badge/Expo-1F6FB2?style=flat-square" alt="Expo"/> <img src="https://img.shields.io/badge/React_Native-1F6FB2?style=flat-square" alt="React Native"/> <img src="https://img.shields.io/badge/Web-1F6FB2?style=flat-square" alt="Web"/>
     </td>
   </tr>
 </table>
+
+### 🕹️ the arcade
+
+Every game is playable in the browser at **[chud.studio/games](https://chud.studio/games)**, including a few that aren't on GitHub:
+
+| game | genre | |
+|---|---|---|
+| 🃏 **[Chudjak](https://chud.studio/chudjak/)** | card game | blackjack against dealer Chud |
+| 🏰 **[Chud Tower Defense](https://chud.studio/ctd/)** | tower defense | defend the lizard tower from Chud |
+| 🏃 **[Chud Is Coming!](https://chud.studio/cic/)** | endless runner | grow the lizard squad and outrun the Chuds |
+
+<div align="center">
+<a href="https://chud.studio/games"><img src="https://img.shields.io/badge/%E2%96%B6_play_all_games-chud.studio%2Fgames-ff8c42?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Play all games at chud.studio/games"/></a>
+</div>
+
 
 <img src="assets/wave-divider.svg" width="100%" alt=""/>
 
