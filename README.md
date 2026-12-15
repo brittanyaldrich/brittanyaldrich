@@ -6,6 +6,7 @@
 Biology grad with a Business Intelligence Analysis certificate, writing SQL, building Tableau dashboards, and shipping JavaScript projects.
 
 <a href="https://chud.studio"><img src="https://img.shields.io/badge/website-chud.studio-0d5a8f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website: chud.studio"/></a>
+<a href="https://www.linkedin.com/in/brittanyaldrich/"><img src="https://img.shields.io/badge/LinkedIn-brittanyaldrich-0a66c2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik00Ljk4IDMuNWEyLjUgMi41IDAgMSAxIDAgNSAyLjUgMi41IDAgMCAxIDAtNXpNMyA5LjVoNFYyMUgzek05LjUgOS41aDMuOHYxLjZoLjA1Yy41My0xIDEuODMtMi4wNSAzLjc3LTIuMDUgNC4wMyAwIDQuNzggMi42NSA0Ljc4IDYuMVYyMWgtNHYtNS4xYzAtMS4yMi0uMDItMi43OC0xLjctMi43OC0xLjcgMC0xLjk2IDEuMzMtMS45NiAyLjdWMjFoLTR6Ii8%2BPC9zdmc%2B&logoColor=white" alt="LinkedIn: brittanyaldrich"/></a>
 <img src="https://img.shields.io/badge/based_in-san_diego,_CA-2a9fd0?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Based in San Diego, CA"/>
 
 </div>
@@ -142,6 +143,6 @@ Every game is playable in the browser at **[chud.studio/games](https://chud.stud
 
 <div align="center">
 
-<a href="https://chud.studio">chud.studio</a> · <img src="https://komarev.com/ghpvc/?username=brittanyaldrich&color=2a9fd0&style=flat-square&label=visitors" alt="profile views"/>
+<a href="https://chud.studio">chud.studio</a> · <a href="https://www.linkedin.com/in/brittanyaldrich/">linkedin</a> · <img src="https://komarev.com/ghpvc/?username=brittanyaldrich&color=2a9fd0&style=flat-square&label=visitors" alt="profile views"/>
 
 </div>
