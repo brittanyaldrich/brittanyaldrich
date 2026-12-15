@@ -89,6 +89,7 @@ An end-to-end analysis of San Diego animal services outcomes from **FY 2021–22
     </td>
     <td width="50%" valign="top">
       <h3>🎰 <a href="https://github.com/brittanyaldrich/chudbet">ChudBet</a></h3>
+      <a href="https://chud.studio/chudbet/"><img src="https://img.shields.io/badge/%E2%96%B6_play-ff8c42?style=flat-square" alt="Play ChudBet"/></a><br/><br/>
       A play-money slot machine with weighted reel odds, payouts, a jackpot, confetti, and screen shake.<br/><br/>
       <b>Highlights:</b> probability-weighted symbol logic, sound effects and music synthesized with the Web Audio API (no audio files), installable PWA<br/><br/>
       <img src="https://img.shields.io/badge/JavaScript-1F6FB2?style=flat-square" alt="JavaScript"/> <img src="https://img.shields.io/badge/Web_Audio_API-1F6FB2?style=flat-square" alt="Web Audio API"/> <img src="https://img.shields.io/badge/PWA-1F6FB2?style=flat-square" alt="PWA"/>
